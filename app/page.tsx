@@ -58,9 +58,9 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-white">
-      <section className="relative w-full max-w-[1440px] mx-auto overflow-hidden bg-white">
+      <section className="relative w-full -mt-16 min-h-[600px] lg:h-[calc(100vh-16px)] max-h-[780px] flex flex-col justify-between overflow-hidden bg-white">
         {/* Dark Blue Tech Background */}
-        <div className="relative w-full -mt-16 rounded-b-[32px] overflow-hidden pt-36 md:pt-44 pb-28 md:pb-36">
+        <div className="relative w-full rounded-b-[32px] overflow-hidden pt-24 md:pt-28 pb-24 md:pb-28">
           <img
             src="/images/homepage/why_choose_banner_2.png"
             alt="Tech network background"
@@ -71,18 +71,18 @@ export default function HomePage() {
           <div className="relative z-20 max-w-[1280px] mx-auto px-6 md:px-14 flex flex-col md:flex-row items-center justify-between gap-6">
             {/* Left Text Column */}
             <div className="max-w-[600px] text-left">
-              <h1 className="text-4xl sm:text-5xl md:text-[52px] font-bold text-white leading-[1.12] tracking-tight">
+              <h1 className="text-3xl sm:text-4xl md:text-[50px] font-bold text-white leading-[1.12] tracking-tight">
                 Master Your Skills with
                 <br />
                 Engaging Quizzes!
               </h1>
-              <p className="mt-4 text-base md:text-[20px] text-white/90 leading-[1.45] max-w-[500px]">
+              <p className="mt-4 text-base md:text-[19px] text-white/90 leading-[1.45] max-w-[500px]">
                 Interactive, fun, and personalized learning designed to boost your
                 knowledge effortlessly.
               </p>
               <a
                 href="#login"
-                className="mt-6 inline-flex items-center justify-center rounded-full bg-[#F44B68] hover:bg-[#e13b58] text-white font-semibold text-base px-8 py-3 shadow-md transition"
+                className="mt-6 inline-flex items-center justify-center rounded-full bg-[#F44B68] hover:bg-[#e13b58] text-white font-semibold text-base px-8 py-2.5 shadow-md transition"
               >
                 Get Started
               </a>
@@ -92,23 +92,23 @@ export default function HomePage() {
             <img
               src="/images/homepage/home_globe.gif"
               alt="Global skill assessment"
-              className="w-52 h-52 sm:w-60 sm:h-60 md:w-[280px] md:h-[280px] object-contain shrink-0"
+              className="w-48 h-48 sm:w-56 sm:h-56 md:w-[260px] md:h-[260px] object-contain shrink-0"
             />
           </div>
         </div>
 
-        {/* Full-Width 3D Figures Overlapping Bottom Edge of Blue Section */}
+        {/* 3D Figures Overlapping Bottom Edge of Blue Section */}
         <div className="relative z-30 w-full -mt-20 md:-mt-28 pointer-events-none">
           <img
             src="/images/homepage/call-center.png"
             alt="Candidates taking skill assessments"
-            className="w-full h-auto max-h-[380px] block object-contain object-bottom mx-auto"
+            className="w-full max-w-[1100px] mx-auto h-auto max-h-[260px] md:max-h-[300px] object-contain object-bottom block"
           />
         </div>
 
         {/* Bottom-Left Orange Ribbon Banner */}
         <div
-          className="absolute bottom-0 left-0 z-40 bg-[#EC8F1A] text-white font-semibold text-base sm:text-lg md:text-[20px] leading-[1.3] text-center px-8 sm:px-12 py-3.5 sm:py-4 pr-14 sm:pr-16"
+          className="absolute bottom-3 left-0 z-40 bg-[#EC8F1A] text-white font-semibold text-base md:text-xl leading-snug text-center px-8 md:px-12 py-3.5 md:py-4 pr-12 md:pr-16 shadow-md"
           style={{ clipPath: "polygon(0 0, 100% 0, 88% 100%, 0 100%)" }}
         >
           SkillKwiz – Verified Skills,
