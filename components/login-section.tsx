@@ -2,7 +2,17 @@
 
 import type React from "react";
 import { useState } from "react";
-import { ShieldCheck, BarChart3, Award } from "lucide-react";
+import Link from "next/link";
+import {
+  Play,
+  Target,
+  PieChart,
+  ClipboardList,
+  Search,
+  Users,
+  BarChart3,
+  Settings,
+} from "lucide-react";
 
 export default function LoginSection() {
   const [mode, setMode] = useState<"signin" | "signup">("signin");
@@ -29,47 +39,45 @@ export default function LoginSection() {
     <section className="py-16 bg-[#000c2a]">
       <div className="max-w-5xl mx-auto px-6">
         <div className="bg-white rounded-2xl overflow-hidden shadow-xl flex flex-col md:flex-row">
-          {/* Left side - Clean lightweight gradient visual */}
-          <div className="w-full md:w-1/2 p-8 md:p-10 bg-gradient-to-br from-[#eef5ff] via-[#dbeaff] to-[#c3dfff] flex flex-col justify-center">
-            <div className="inline-flex items-center gap-2 bg-white/80 text-[#00418d] text-xs font-semibold px-3 py-1.5 rounded-full w-fit mb-6 shadow-sm">
-              <ShieldCheck className="w-4 h-4 text-[#f73e5d]" />
-              Trusted Skill Assessments
+          {/* Left side - Clean Skill Assessment Library panel + Watch Video button */}
+          <div className="w-full md:w-1/2 p-8 md:p-10 bg-white flex flex-col items-center justify-center">
+            <div className="w-full max-w-[420px] rounded-xl bg-[#F8FAFC] border border-gray-100 p-6 sm:p-7 shadow-sm">
+              {/* Top Icon Row */}
+              <div className="flex items-center justify-between mb-4 px-2">
+                <Target className="w-10 h-10 text-[#f73e5d]" />
+                <PieChart className="w-10 h-10 text-[#00a8e8]" />
+                <Settings className="w-9 h-9 text-[#94a3b8]" />
+              </div>
+
+              {/* Stacked Brand Typography */}
+              <div className="space-y-1 my-4">
+                <div className="text-left pl-1 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#f73e5d]">
+                  SKILL
+                </div>
+                <div className="text-center text-3xl sm:text-4xl font-extrabold tracking-tight text-[#00a8e8]">
+                  ASSESSMENT
+                </div>
+                <div className="text-right pr-1 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#F59E0B]">
+                  LIBRARY
+                </div>
+              </div>
+
+              {/* Bottom Icon Row */}
+              <div className="flex items-center justify-between mt-5 px-2">
+                <ClipboardList className="w-9 h-9 text-[#0A3478]" />
+                <Users className="w-10 h-10 text-[#00a8e8]" />
+                <Search className="w-9 h-9 text-[#64748b]" />
+                <BarChart3 className="w-9 h-9 text-[#0A3478]" />
+              </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-[#00418d] mb-4 leading-snug">
-              Verify Talent with Confidence
-            </h2>
-            <p className="text-gray-700 text-sm md:text-base mb-8 leading-relaxed">
-              Join SkillKwiz to schedule secure assessments, review verified
-              reports, and streamline your hiring workflow.
-            </p>
-
-            <div className="space-y-4">
-              <div className="flex items-center gap-3 text-gray-800">
-                <div className="w-10 h-10 rounded-lg bg-white flex items-center justify-center shadow-sm shrink-0">
-                  <ShieldCheck className="w-5 h-5 text-[#00418d]" />
-                </div>
-                <span className="text-sm font-medium">
-                  Biometric-verified secure testing centers
-                </span>
-              </div>
-              <div className="flex items-center gap-3 text-gray-800">
-                <div className="w-10 h-10 rounded-lg bg-white flex items-center justify-center shadow-sm shrink-0">
-                  <BarChart3 className="w-5 h-5 text-[#f73e5d]" />
-                </div>
-                <span className="text-sm font-medium">
-                  Instant percentile & skill breakdown reports
-                </span>
-              </div>
-              <div className="flex items-center gap-3 text-gray-800">
-                <div className="w-10 h-10 rounded-lg bg-white flex items-center justify-center shadow-sm shrink-0">
-                  <Award className="w-5 h-5 text-[#d4a017]" />
-                </div>
-                <span className="text-sm font-medium">
-                  Built for both candidates and employers
-                </span>
-              </div>
-            </div>
+            <Link
+              href="/about#video"
+              className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#0A3478] hover:bg-[#082A61] text-white font-semibold px-7 py-3 shadow-md transition"
+            >
+              <Play className="w-4 h-4 fill-white" />
+              Watch Video
+            </Link>
           </div>
 
           {/* Right side - Sign In / Sign Up Form */}
