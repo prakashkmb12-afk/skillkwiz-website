@@ -1,8 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
-
-const states = [
+const rows = [
   {
     leftFront: "/images/homepage/skills_6.png",
     leftFrontAlt: "Man in suit facing glowing data screens",
@@ -13,7 +11,7 @@ const states = [
     rightBack: "/images/homepage/skills_4.png",
     rightBackAlt: "Woman working at desk with lamp",
     paragraph:
-      "SkillKwiz seeks to benchmark people's skills in their chosen profession. We conduct skill testing in secure centers with candidate authentication. The skill reports will be available to you, so you no longer have to conduct technical interviews.",
+      "SkillKwiz seeks to benchmark people's skills in their chosen profession. We conduct skill testing in secure centers with candidate authentication. The skill reports will be available to you, so you no longer have to conduct technical interviews",
   },
   {
     leftFront: "/images/homepage/skills_5.png",
@@ -30,72 +28,61 @@ const states = [
 ];
 
 export default function AuthenticateSkillsSection() {
-  const [activeIndex, setActiveIndex] = useState(0);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setActiveIndex((prev) => (prev === 0 ? 1 : 0));
-    }, 3500);
-
-    return () => clearInterval(timer);
-  }, []);
-
-  const current = states[activeIndex];
-
   return (
     <section className="bg-white py-16 md:py-24 px-6">
-      <div className="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-3 items-center gap-10 md:gap-12">
-        {/* Left Column: Stacked Tilted Cards */}
-        <div
-          className="relative w-[220px] sm:w-[250px] h-[300px] sm:h-[340px] mx-auto cursor-pointer"
-          onClick={() => setActiveIndex((prev) => (prev === 0 ? 1 : 0))}
-          title="Click to switch cards"
-        >
-          <img
-            src={current.leftBack}
-            alt={current.leftBackAlt}
-            className="absolute inset-0 w-full h-full object-cover rounded-2xl shadow-lg opacity-90 rotate-6 transition-all duration-700 ease-in-out"
-          />
-          <img
-            src={current.leftFront}
-            alt={current.leftFrontAlt}
-            className="relative z-10 w-full h-full object-cover rounded-2xl shadow-xl -rotate-6 transition-all duration-700 ease-in-out"
-          />
-        </div>
+      <div className="max-w-[1200px] mx-auto">
+        {rows.map((row, index) => (
+          <div
+            key={row.leftFront}
+            className={`grid grid-cols-1 md:grid-cols-3 items-center gap-10 md:gap-12 ${
+              index === 1 ? "mt-20 md:mt-24" : ""
+            }`}
+          >
+            {/* Left Column: Stacked Tilted Cards */}
+            <div className="relative w-[220px] sm:w-[250px] h-[300px] sm:h-[340px] mx-auto group">
+              <img
+                src={row.leftBack}
+                alt={row.leftBackAlt}
+                className="absolute inset-0 w-full h-full object-cover rounded-2xl shadow-lg opacity-90 rotate-6 translate-x-3 translate-y-2 transition-transform duration-300 group-hover:rotate-3"
+              />
+              <img
+                src={row.leftFront}
+                alt={row.leftFrontAlt}
+                className="relative z-10 w-full h-full object-cover rounded-2xl shadow-xl -rotate-6 transition-transform duration-300 hover:rotate-0"
+              />
+            </div>
 
-        {/* Center Column: Heading & Paragraph */}
-        <div className="text-center px-2">
-          <h2 className="text-2xl sm:text-3xl md:text-[32px] font-bold text-[#0F1E54] text-center leading-tight">
-            Authenticate Skills,
-            <br />
-            Simplify Hiring
-          </h2>
-          <p className="mt-4 text-sm sm:text-base text-[#1E293B] text-center leading-relaxed max-w-[340px] mx-auto transition-opacity duration-500">
-            {current.paragraph}
-          </p>
-        </div>
+            {/* Center Column: Heading & Paragraph */}
+            <div className="text-center px-2">
+              <h2 className="text-2xl sm:text-3xl md:text-[32px] font-bold text-[#0F1E54] text-center leading-tight">
+                Authenticate Skills,
+                <br />
+                Simplify Hiring
+              </h2>
+              <p className="mt-4 text-sm sm:text-base text-[#1E293B] text-center leading-relaxed max-w-[340px] mx-auto">
+                {row.paragraph}
+              </p>
+            </div>
 
-        {/* Right Column: Stacked Tilted Cards */}
-        <div
-          className="relative w-[220px] sm:w-[250px] h-[300px] sm:h-[340px] mx-auto cursor-pointer"
-          onClick={() => setActiveIndex((prev) => (prev === 0 ? 1 : 0))}
-          title="Click to switch cards"
-        >
-          <div className="absolute inset-0 w-full h-full overflow-hidden rounded-2xl shadow-lg opacity-90 -rotate-6 transition-all duration-700 ease-in-out">
-            <img
-              src={current.rightBack}
-              alt={current.rightBackAlt}
-              className="w-full h-full object-cover scale-110"
-            />
+            {/* Right Column: Stacked Tilted Cards */}
+            <div className="relative w-[220px] sm:w-[250px] h-[300px] sm:h-[340px] mx-auto group">
+              <div className="absolute inset-0 w-full h-full overflow-hidden rounded-2xl shadow-lg opacity-90 -rotate-6 -translate-x-3 translate-y-2 transition-transform duration-300 group-hover:-rotate-3">
+                <img
+                  src={row.rightBack}
+                  alt={row.rightBackAlt}
+                  className="w-full h-full object-cover scale-110"
+                />
+              </div>
+              <div className="relative z-10 w-full h-full overflow-hidden rounded-2xl shadow-xl rotate-6 transition-transform duration-300 hover:rotate-0">
+                <img
+                  src={row.rightFront}
+                  alt={row.rightFrontAlt}
+                  className="w-full h-full object-cover scale-110"
+                />
+              </div>
+            </div>
           </div>
-          <div className="relative z-10 w-full h-full overflow-hidden rounded-2xl shadow-xl rotate-6 transition-all duration-700 ease-in-out">
-            <img
-              src={current.rightFront}
-              alt={current.rightFrontAlt}
-              className="w-full h-full object-cover scale-110"
-            />
-          </div>
-        </div>
+        ))}
       </div>
     </section>
   );
