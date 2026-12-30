@@ -37,7 +37,7 @@ export function SiteHeader() {
               <li key={item.name}>
                 <Link
                   href={item.href}
-                  className={`text-sm md:text-[18px] font-medium transition-colors whitespace-nowrap ${
+                  className={`text-sm md:text-[18px] font-medium transition-colors whitespace-nowrap focus:outline-none focus-visible:ring-0 ${
                     isActive
                       ? "text-[#E9D28A] border-b-2 border-[#E9D28A] pb-1"
                       : "text-white/95 hover:text-white"

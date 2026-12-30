@@ -60,7 +60,7 @@ export default function HomePage() {
     <div className="min-h-screen bg-white">
       <section className="relative w-full max-w-[1440px] mx-auto overflow-hidden bg-white">
         {/* Dark Blue Tech Background */}
-        <div className="relative w-full -mt-16 rounded-b-[32px] overflow-hidden pt-24 pb-28 md:pb-36">
+        <div className="relative w-full -mt-16 rounded-b-[32px] overflow-hidden pt-36 md:pt-44 pb-28 md:pb-36">
           <img
             src="/images/homepage/why_choose_banner_2.png"
             alt="Tech network background"
