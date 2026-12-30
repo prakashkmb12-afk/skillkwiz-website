@@ -194,8 +194,8 @@ export default function AboutPage() {
       </section>
 
       {/* Video Section */}
-      <section id="video" className="w-full bg-white py-8 scroll-mt-24">
-        <div className="max-w-7xl mx-auto px-6">
+      <section id="video" className="w-full bg-white py-10 scroll-mt-24">
+        <div className="max-w-3xl mx-auto px-6">
           <AboutVideoPlayer
             src="/images/aboutpage/about_video.mp4"
             poster="/images/aboutpage/about_video_thumbnail.jpg"

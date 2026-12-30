@@ -47,8 +47,8 @@ export default function AboutVideoPlayer({
           aria-label="Play video"
           className="absolute inset-0 flex items-center justify-center bg-black/25 hover:bg-black/35 transition-colors cursor-pointer group"
         >
-          <span className="w-20 h-20 bg-[#00418d] group-hover:bg-[#f73e5d] rounded-full flex items-center justify-center shadow-xl transition-all duration-300 group-hover:scale-110">
-            <Play className="w-9 h-9 text-white ml-1 fill-white" />
+          <span className="w-16 h-16 bg-[#00418d] group-hover:bg-[#f73e5d] rounded-full flex items-center justify-center shadow-xl transition-all duration-300 group-hover:scale-110">
+            <Play className="w-7 h-7 text-white ml-0.5 fill-white" />
           </span>
         </button>
       )}
