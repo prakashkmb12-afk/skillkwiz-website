@@ -2,13 +2,11 @@
 
 import { useState, useEffect } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import Image from "next/image";
 
 interface CarouselSlide {
   title: string;
   alt: string;
   image: string;
-  positionClass: string;
 }
 
 const slides: CarouselSlide[] = [
@@ -16,25 +14,21 @@ const slides: CarouselSlide[] = [
     title: "Skill Assessment",
     alt: "Drivers License verification",
     image: "/images/homepage/Carousel/Drivers License.jpg",
-    positionClass: "top-8 left-8 md:top-12 md:left-14 text-left",
   },
   {
     title: "Quiz Excellence",
     alt: "Pick a laptop assessment",
     image: "/images/homepage/Carousel/Pick - Laptop.jpg",
-    positionClass: "top-8 left-8 md:top-12 md:left-14 text-left",
   },
   {
     title: "Learning Journey",
     alt: "Secure testing center",
     image: "/images/homepage/Carousel/Secure Center.jpg",
-    positionClass: "top-8 left-8 md:top-12 md:left-14 text-left",
   },
   {
     title: "Hiring Simplified",
     alt: "Skill Library",
     image: "/images/homepage/Carousel/Skill Library.jpg",
-    positionClass: "top-8 left-1/2 -translate-x-1/2 text-center",
   },
 ];
 
@@ -69,11 +63,11 @@ export default function LetterCarousel() {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6">
       <div className="relative overflow-hidden rounded-2xl bg-white shadow-xl">
-        <div className="relative h-[320px] sm:h-[400px] md:h-[460px] w-full bg-white">
+        <div className="relative min-h-[420px] sm:min-h-[470px] md:min-h-[520px] w-full bg-white">
           {slides.map((slide, index) => (
             <div
               key={slide.image}
-              className={`absolute inset-0 w-full h-full bg-white transition-all duration-500 ease-in-out ${
+              className={`absolute inset-0 w-full h-full flex flex-col items-center justify-center bg-white py-8 px-4 transition-all duration-500 ease-in-out ${
                 index === currentSlide
                   ? "opacity-100 translate-x-0 z-10"
                   : index < currentSlide
@@ -82,19 +76,14 @@ export default function LetterCarousel() {
               }`}
               aria-hidden={index !== currentSlide}
             >
-              <Image
-                src={slide.image}
-                alt={slide.alt}
-                fill
-                sizes="(max-width: 1280px) 100vw, 1280px"
-                className="object-cover object-center opacity-100"
-                priority={index === 0}
-              />
-              <h3
-                className={`absolute z-10 ${slide.positionClass} text-3xl sm:text-4xl md:text-5xl font-bold bg-gradient-to-r from-[#2563EB] via-[#7C8E7A] to-[#FACC15] bg-clip-text text-transparent tracking-tight whitespace-nowrap`}
-              >
+              <h3 className="text-3xl sm:text-4xl md:text-5xl font-bold text-center bg-gradient-to-r from-[#2563EB] via-[#7C8E7A] to-[#FACC15] bg-clip-text text-transparent tracking-tight mb-6">
                 {slide.title}
               </h3>
+              <img
+                src={slide.image}
+                alt={slide.alt}
+                className="w-full max-w-[680px] h-[280px] sm:h-[320px] md:h-[360px] object-contain mx-auto rounded-xl"
+              />
             </div>
           ))}
         </div>
@@ -102,14 +91,14 @@ export default function LetterCarousel() {
         {/* Navigation buttons */}
         <button
           onClick={prevSlide}
-          className="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 bg-white/85 hover:bg-white p-2 rounded-full shadow-md z-20 transition-colors"
+          className="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 bg-white hover:bg-gray-50 border border-gray-200 p-2 rounded-full shadow-md z-20 transition-colors"
           aria-label="Previous slide"
         >
           <ChevronLeft className="h-5 w-5 sm:h-6 sm:w-6 text-[#00418d]" />
         </button>
         <button
           onClick={nextSlide}
-          className="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 bg-white/85 hover:bg-white p-2 rounded-full shadow-md z-20 transition-colors"
+          className="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 bg-white hover:bg-gray-50 border border-gray-200 p-2 rounded-full shadow-md z-20 transition-colors"
           aria-label="Next slide"
         >
           <ChevronRight className="h-5 w-5 sm:h-6 sm:w-6 text-[#00418d]" />
@@ -124,7 +113,7 @@ export default function LetterCarousel() {
               className={`h-2.5 rounded-full transition-all ${
                 index === currentSlide
                   ? "bg-[#f73e5d] w-8"
-                  : "bg-white/80 w-2.5 hover:bg-white"
+                  : "bg-gray-300 w-2.5 hover:bg-gray-400"
               }`}
               aria-label={`Go to slide ${index + 1}: ${slide.alt}`}
             />
