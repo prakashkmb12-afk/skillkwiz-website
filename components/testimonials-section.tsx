@@ -137,11 +137,20 @@ export default function TestimonialsSection() {
   };
 
   return (
-    <section className="py-16 bg-white">
+    <section className="py-16 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-6">
-        <h2 className="text-3xl font-bold text-center mb-12">
-          What Our Clients Say
-        </h2>
+        <div className="relative flex items-center justify-center mb-12">
+          <span
+            aria-hidden="true"
+            className="select-none pointer-events-none text-5xl sm:text-7xl md:text-8xl font-extrabold tracking-widest uppercase text-transparent"
+            style={{ WebkitTextStroke: "1.5px #e5e7eb" }}
+          >
+            Testimonials
+          </span>
+          <h2 className="absolute text-2xl sm:text-3xl font-bold text-center text-gray-900">
+            What Our Clients Say
+          </h2>
+        </div>
 
         <div className="relative">
           {/* Navigation buttons */}
@@ -214,13 +223,11 @@ export default function TestimonialsSection() {
                     ))}
                   </div>
                 </div>
-                <p
-                  className={`text-center ${
-                    index === 1 ? "text-sm" : "text-xs"
-                  } ${index !== 1 ? "line-clamp-4" : ""}`}
-                >
-                  "{testimonial.quote}"
-                </p>
+                {index === 1 && (
+                  <p className="text-center text-sm text-white/95 leading-relaxed">
+                    "{testimonial.quote}"
+                  </p>
+                )}
               </div>
             ))}
           </div>

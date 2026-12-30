@@ -128,14 +128,18 @@ export default function HomePage() {
           />
         </div>
 
-        {/* SkillKwiz Tag - Positioned cleanly below the call center image */}
-        <div className="relative mt-6 md:mt-10 overflow-hidden" style={{ zIndex: 3 }}>
-          <div className="bg-[#f6c648] text-[#00418d] py-4 px-8 inline-block transform skew-x-12 -ml-4 shadow-sm">
-            <div className="transform -skew-x-12">
-              <h2 className="text-lg sm:text-xl font-bold">
-                SkillKwiz – Verified Skills, Simplified Hiring
-              </h2>
-            </div>
+        {/* SkillKwiz Ribbon Tag - Positioned cleanly below the call center image */}
+        <div className="relative -mt-6 md:-mt-10 overflow-hidden" style={{ zIndex: 3 }}>
+          <div
+            className="bg-[#e68a00] text-white py-3.5 pl-6 pr-12 sm:pl-8 sm:pr-14 inline-block shadow-md"
+            style={{
+              clipPath:
+                "polygon(0 0, calc(100% - 20px) 0, 100% 50%, calc(100% - 20px) 100%, 0 100%)",
+            }}
+          >
+            <h2 className="text-base sm:text-xl font-bold">
+              SkillKwiz – Verified Skills, Simplified Hiring
+            </h2>
           </div>
 
           {/* 4-Slide Banner Carousel */}

@@ -126,27 +126,27 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="w-full md:w-1/2 grid grid-cols-3 gap-4 items-center">
+            <div className="w-full md:w-1/2 grid grid-cols-3 gap-4 items-start">
               <Image
                 src="/images/aboutpage/about_who_we_are-0.png"
                 alt="Team collaboration"
-                height={240}
+                height={260}
                 width={180}
-                className="rounded-lg w-full h-auto object-cover transition-transform duration-300 hover:-translate-y-1"
+                className="rounded-2xl w-full h-auto object-cover shadow-md transition-transform duration-300 hover:-translate-y-1"
               />
               <Image
                 src="/images/aboutpage/about_who_we_are-1.png"
                 alt="Team collaboration"
-                height={240}
+                height={260}
                 width={180}
-                className="rounded-lg w-full h-auto object-cover transition-transform duration-300 hover:-translate-y-1"
+                className="rounded-2xl w-full h-auto object-cover shadow-md mt-8 md:mt-10 transition-transform duration-300 hover:-translate-y-1"
               />
               <Image
                 src="/images/aboutpage/about_who_we_are-2.png"
                 alt="Team collaboration"
-                height={240}
+                height={260}
                 width={180}
-                className="rounded-lg w-full h-auto object-cover transition-transform duration-300 hover:-translate-y-1"
+                className="rounded-2xl w-full h-auto object-cover shadow-md transition-transform duration-300 hover:-translate-y-1"
               />
             </div>
           </div>

@@ -5,9 +5,9 @@ export default function AuthenticateSkillsSection() {
     <section className="py-14 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 items-center">
-          {/* Left side images */}
+          {/* Left side tilted card pair */}
           <div className="grid grid-cols-2 gap-4 items-center">
-            <div className="overflow-hidden rounded-xl shadow-md transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-xl">
+            <div className="overflow-hidden rounded-xl shadow-lg transform -rotate-3 hover:rotate-0 hover:-translate-y-2 transition-all duration-300 ease-out hover:shadow-xl">
               <Image
                 src="/images/homepage/skills_1.png"
                 alt="Professional working at night"
@@ -16,7 +16,7 @@ export default function AuthenticateSkillsSection() {
                 className="w-full h-56 sm:h-64 object-cover object-center transition-transform duration-500 hover:scale-105"
               />
             </div>
-            <div className="overflow-hidden rounded-xl shadow-md mt-8 transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-xl">
+            <div className="overflow-hidden rounded-xl shadow-lg mt-8 transform rotate-2 hover:rotate-0 hover:-translate-y-2 transition-all duration-300 ease-out hover:shadow-xl">
               <Image
                 src="/images/homepage/skills_2.png"
                 alt="Professional in tech environment"
@@ -42,9 +42,9 @@ export default function AuthenticateSkillsSection() {
             </p>
           </div>
 
-          {/* Right side images */}
+          {/* Right side tilted card pair */}
           <div className="grid grid-cols-2 gap-4 items-center">
-            <div className="overflow-hidden rounded-xl shadow-md mt-8 transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-xl">
+            <div className="overflow-hidden rounded-xl shadow-lg mt-8 transform -rotate-2 hover:rotate-0 hover:-translate-y-2 transition-all duration-300 ease-out hover:shadow-xl">
               <Image
                 src="/images/homepage/skills_3.png"
                 alt="Professional at workstation"
@@ -53,7 +53,7 @@ export default function AuthenticateSkillsSection() {
                 className="w-full h-56 sm:h-64 object-cover object-center transition-transform duration-500 hover:scale-105"
               />
             </div>
-            <div className="overflow-hidden rounded-xl shadow-md transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-xl">
+            <div className="overflow-hidden rounded-xl shadow-lg transform rotate-3 hover:rotate-0 hover:-translate-y-2 transition-all duration-300 ease-out hover:shadow-xl">
               <Image
                 src="/images/homepage/skills_4.png"
                 alt="Business professional looking at digital interface"

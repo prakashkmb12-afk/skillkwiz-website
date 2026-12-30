@@ -120,7 +120,7 @@ export default function LoginSection() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Full Name"
-                    className="w-full bg-gray-100 text-gray-800 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-[#f6c648]"
+                    className="w-full bg-gray-100/95 text-gray-800 px-5 py-3 rounded-full focus:outline-none focus:ring-2 focus:ring-[#f6c648]"
                     required
                   />
                 )}
@@ -130,7 +130,7 @@ export default function LoginSection() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Email"
-                  className="w-full bg-gray-100 text-gray-800 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-[#f6c648]"
+                  className="w-full bg-gray-100/95 text-gray-800 px-5 py-3 rounded-full focus:outline-none focus:ring-2 focus:ring-[#f6c648]"
                   required
                 />
 
@@ -139,7 +139,7 @@ export default function LoginSection() {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="Password"
-                  className="w-full bg-gray-100 text-gray-800 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-[#f6c648]"
+                  className="w-full bg-gray-100/95 text-gray-800 px-5 py-3 rounded-full focus:outline-none focus:ring-2 focus:ring-[#f6c648]"
                   required
                 />
 
@@ -149,13 +149,13 @@ export default function LoginSection() {
                     value={confirmPassword}
                     onChange={(e) => setConfirmPassword(e.target.value)}
                     placeholder="Confirm Password"
-                    className="w-full bg-gray-100 text-gray-800 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-[#f6c648]"
+                    className="w-full bg-gray-100/95 text-gray-800 px-5 py-3 rounded-full focus:outline-none focus:ring-2 focus:ring-[#f6c648]"
                     required
                   />
                 )}
 
                 {mode === "signin" && (
-                  <div className="flex items-center justify-between text-sm">
+                  <div className="flex items-center justify-between text-sm px-1">
                     <label className="flex items-center text-white/90">
                       <input type="checkbox" className="h-4 w-4 mr-2" />
                       Remember me
@@ -167,14 +167,14 @@ export default function LoginSection() {
                 )}
 
                 {feedback && (
-                  <p className="text-sm text-[#f6c648] font-medium">
+                  <p className="text-sm text-[#f6c648] font-medium px-1">
                     {feedback}
                   </p>
                 )}
 
                 <button
                   type="submit"
-                  className="w-full bg-[#f73e5d] text-white p-3 rounded-md font-semibold hover:bg-[#e13250] transition-colors"
+                  className="w-full bg-[#f73e5d] text-white py-3 rounded-full font-semibold hover:bg-[#e13250] transition-colors shadow-md"
                 >
                   {mode === "signin" ? "Sign In" : "Sign Up"}
                 </button>
