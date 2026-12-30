@@ -5,26 +5,36 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
 
 interface CarouselSlide {
+  title: string;
   alt: string;
   image: string;
+  positionClass: string;
 }
 
 const slides: CarouselSlide[] = [
   {
+    title: "Skill Assessment",
     alt: "Drivers License verification",
     image: "/images/homepage/Carousel/Drivers License.jpg",
+    positionClass: "top-8 left-8 md:top-12 md:left-14 text-left",
   },
   {
+    title: "Quiz Excellence",
     alt: "Pick a laptop assessment",
     image: "/images/homepage/Carousel/Pick - Laptop.jpg",
+    positionClass: "top-8 left-8 md:top-12 md:left-14 text-left",
   },
   {
+    title: "Learning Journey",
     alt: "Secure testing center",
     image: "/images/homepage/Carousel/Secure Center.jpg",
+    positionClass: "top-8 left-8 md:top-12 md:left-14 text-left",
   },
   {
+    title: "Hiring Simplified",
     alt: "Skill Library",
     image: "/images/homepage/Carousel/Skill Library.jpg",
+    positionClass: "top-8 left-1/2 -translate-x-1/2 text-center",
   },
 ];
 
@@ -58,12 +68,12 @@ export default function LetterCarousel() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6">
-      <div className="relative overflow-hidden rounded-2xl shadow-xl">
-        <div className="relative h-[320px] sm:h-[400px] md:h-[460px] w-full">
+      <div className="relative overflow-hidden rounded-2xl bg-white shadow-xl">
+        <div className="relative h-[320px] sm:h-[400px] md:h-[460px] w-full bg-white">
           {slides.map((slide, index) => (
             <div
               key={slide.image}
-              className={`absolute inset-0 w-full h-full transition-all duration-500 ease-in-out ${
+              className={`absolute inset-0 w-full h-full bg-white transition-all duration-500 ease-in-out ${
                 index === currentSlide
                   ? "opacity-100 translate-x-0 z-10"
                   : index < currentSlide
@@ -80,6 +90,11 @@ export default function LetterCarousel() {
                 className="object-cover object-center opacity-100"
                 priority={index === 0}
               />
+              <h3
+                className={`absolute z-10 ${slide.positionClass} text-3xl sm:text-4xl md:text-5xl font-bold bg-gradient-to-r from-[#2563EB] via-[#7C8E7A] to-[#FACC15] bg-clip-text text-transparent tracking-tight whitespace-nowrap`}
+              >
+                {slide.title}
+              </h3>
             </div>
           ))}
         </div>
