@@ -52,18 +52,12 @@ export default function WhyChooseSection() {
           in your organization.
         </p>
 
-        {/* Transparent card row wrapper — only individual cards have bg-white */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mb-16 items-stretch bg-transparent">
-          {features.map((feature, index) => (
+        {/* Straight, equal-height 3-column card grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 items-stretch max-w-[1140px] mx-auto mb-16 bg-transparent">
+          {features.map((feature) => (
             <div
               key={feature.title}
-              className={`bg-white rounded-xl p-6 text-gray-900 shadow-xl border border-gray-100 flex flex-col items-center text-center transition-all duration-300 ease-out hover:rotate-0 hover:-translate-y-2 hover:shadow-2xl ${
-                index === 0
-                  ? "md:-rotate-3"
-                  : index === 2
-                  ? "md:rotate-3"
-                  : "md:-translate-y-3 md:scale-105 z-10"
-              }`}
+              className="bg-white rounded-2xl p-7 text-gray-900 shadow-lg flex flex-col items-center text-center h-full transition-transform duration-300 hover:-translate-y-1"
             >
               <div className="w-16 h-16 bg-[#c3dfff] rounded-full flex items-center justify-center overflow-hidden mb-4 shrink-0">
                 <img
