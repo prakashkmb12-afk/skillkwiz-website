@@ -58,95 +58,79 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Hero Wrapper */}
-      <div className="relative w-full overflow-hidden bg-white">
-        {/* Dark Blue Tech Background Section */}
+      {/* Outer Wrapper */}
+      <div className="relative w-full overflow-x-clip bg-white">
+        {/* Dark Blue Tech Background */}
         <section
           ref={heroRef}
-          className="relative w-full -mt-16 pt-24 md:pt-32 pb-28 sm:pb-36 md:pb-48 bg-[#001a5c] text-white overflow-hidden rounded-b-[2rem] z-10"
+          className="relative w-full -mt-16 rounded-b-[32px] overflow-hidden pt-28 pb-40 md:pb-52 bg-[#001a5c]"
         >
-          {/* Dark Blue Plexus/Network Background */}
-          <Image
+          <img
             src="/images/homepage/why_choose_banner_2.png"
             alt=""
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-center opacity-95"
-            aria-hidden="true"
-          />
-          <div
-            className="absolute inset-0 bg-gradient-to-r from-[#001a5c]/70 via-[#00246b]/40 to-[#001a5c]/60 z-0"
+            className="absolute inset-0 w-full h-full object-cover"
             aria-hidden="true"
           />
 
-          <div className="max-w-7xl mx-auto px-6 md:px-10 relative z-30">
-            <div className="flex flex-col lg:flex-row items-center justify-between gap-8">
-              {/* Left Side Hero Content */}
-              <div className="max-w-xl text-center lg:text-left relative z-30">
-                <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight">
-                  Master Your Skills with
-                  <br />
-                  Engaging Quizzes!
-                </h1>
-                <p className="text-base sm:text-lg text-white/90 mb-8 leading-relaxed">
-                  Interactive, fun, and personalized learning designed to boost
-                  your knowledge effortlessly.
-                </p>
-                <Link
-                  href="/services"
-                  className="inline-flex items-center justify-center bg-[#ff4d6d] hover:bg-[#e63e5d] text-white px-9 py-3 rounded-full font-semibold transition-colors shadow-lg"
-                >
-                  Get Started
-                </Link>
-              </div>
+          <div className="relative z-20 max-w-[1200px] mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center justify-between gap-8">
+            {/* Left Text Block */}
+            <div className="text-center md:text-left">
+              <h1 className="text-4xl md:text-6xl font-bold text-white leading-tight">
+                Master Your Skills with
+                <br />
+                Engaging Quizzes!
+              </h1>
+              <p className="mt-4 text-lg md:text-xl text-white/90 max-w-lg leading-relaxed mx-auto md:mx-0">
+                Interactive, fun, and personalized learning designed to boost
+                your knowledge effortlessly.
+              </p>
+              <Link
+                href="/services"
+                className="mt-7 inline-block bg-[#F43F5E] hover:bg-[#e11d48] text-white font-semibold text-base px-9 py-3.5 rounded-full shadow-lg transition-colors"
+              >
+                Get Started
+              </Link>
+            </div>
 
-              {/* Right Side Rotating Globe */}
-              <div ref={globeRef} className="flex justify-center items-center shrink-0">
-                <Image
-                  src="/images/homepage/home_globe.gif"
-                  alt="SkillKwiz assessment platform globe"
-                  width={360}
-                  height={360}
-                  className="w-64 h-64 md:w-80 md:h-80 object-contain"
-                  priority
-                />
-              </div>
+            {/* Right Globe */}
+            <div ref={globeRef} className="shrink-0">
+              <img
+                src="/images/homepage/home_globe.gif"
+                alt="SkillKwiz globe"
+                className="w-64 h-64 md:w-[340px] md:h-[340px] object-contain shrink-0"
+              />
             </div>
           </div>
         </section>
 
-        {/* Foreground 3D Figures Overlapping Dark Blue Bottom Edge + Orange Ribbon */}
+        {/* Foreground 3D Figures Image */}
         <div
           ref={callCenterRef}
-          className="relative w-full -mt-24 md:-mt-36 lg:-mt-44 z-20 pointer-events-none"
+          className="relative z-30 w-full -mt-36 md:-mt-52 pointer-events-none"
         >
-          <Image
+          <img
             src="/images/homepage/call-center.png"
             alt="3D figures wearing orange headphones with orange laptops"
-            width={1400}
-            height={700}
-            className="w-full max-w-[1400px] mx-auto h-auto object-cover"
-            priority
+            className="w-full h-auto min-h-[280px] object-cover object-bottom block"
           />
-
-          {/* Bottom-Left Orange Ribbon Banner */}
-          <div
-            className="absolute bottom-4 sm:bottom-6 md:bottom-8 left-0 z-30 bg-[#F59E0B] text-white font-semibold text-sm sm:text-base md:text-xl px-6 sm:px-8 py-3 sm:py-4 pr-10 sm:pr-14 shadow-lg pointer-events-auto"
-            style={{
-              clipPath: "polygon(0 0, 90% 0, 100% 50%, 90% 100%, 0 100%)",
-            }}
-          >
-            SkillKwiz – Verified Skills,
-            <br />
-            Simplified Hiring
-          </div>
         </div>
 
-        {/* 4-Slide Banner Carousel */}
-        <div className="relative z-20 bg-white pt-8 pb-12">
-          <LetterCarousel />
+        {/* Bottom-Left Orange Ribbon */}
+        <div
+          className="absolute bottom-0 left-0 z-40 bg-[#F59E0B] text-white font-bold text-xl md:text-2xl leading-snug text-center px-10 py-6 pr-16 shadow-md"
+          style={{
+            clipPath: "polygon(0 0, 88% 0, 100% 50%, 88% 100%, 0 100%)",
+          }}
+        >
+          SkillKwiz – Verified Skills,
+          <br />
+          Simplified Hiring
         </div>
+      </div>
+
+      {/* 4-Slide Banner Carousel */}
+      <div className="relative z-20 bg-white pt-10 pb-12">
+        <LetterCarousel />
       </div>
 
       {/* Rest of the content */}
