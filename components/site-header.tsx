@@ -15,9 +15,9 @@ export default function SiteHeader() {
   const pathname = usePathname();
 
   return (
-    <header className="absolute top-0 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-[780px] h-[72px] rounded-b-[24px] bg-[#3B6296]/90 backdrop-blur-sm shadow-md">
-      <nav className="flex items-center justify-between h-full px-8 text-white">
-        {/* Left: Logo + SkillKwiz Text */}
+    <header className="absolute top-0 left-1/2 -translate-x-1/2 z-50 w-[86%] max-w-[920px] h-[76px] md:h-[88px] rounded-b-[30px] bg-[#3E6291]/90 backdrop-blur-sm shadow-md">
+      <nav className="flex items-center justify-center md:justify-between h-full px-8 md:px-14 gap-8 text-white">
+        {/* Left: SkillKwiz logo + text */}
         <Link
           href="/"
           className="flex items-center gap-2.5 shrink-0 group"
@@ -26,91 +26,63 @@ export default function SiteHeader() {
           <Image
             src="/images/logo.png"
             alt="SkillKwiz Logo"
-            width={36}
-            height={36}
-            className="h-9 w-9 object-contain shrink-0"
+            width={38}
+            height={38}
+            className="h-9 w-9 md:h-10 md:w-10 object-contain shrink-0"
             priority
           />
-          <span className="text-xl font-bold tracking-tight text-white whitespace-nowrap group-hover:text-yellow-300 transition-colors">
+          <span className="text-xl font-bold text-white whitespace-nowrap group-hover:text-[#E9D28A] transition-colors">
             SkillKwiz
           </span>
         </Link>
 
         {/* Right: Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-7 text-base font-medium">
+        <div className="hidden md:flex items-center gap-6 md:gap-8 text-lg md:text-[19px] font-medium">
           <Link
             href="/"
-            className={`relative group py-1 whitespace-nowrap transition-colors ${
+            className={`whitespace-nowrap pb-1 transition-colors ${
               pathname === "/"
-                ? "text-[#FACC15]"
-                : "text-white hover:text-[#FACC15]"
+                ? "text-[#E9D28A] border-b border-[#E9D28A]"
+                : "text-white/95 hover:text-white"
             }`}
           >
             Home
-            <span
-              className={`absolute left-0 bottom-0 w-full h-0.5 bg-[#FACC15] transition-transform duration-300 origin-left ${
-                pathname === "/"
-                  ? "scale-x-100"
-                  : "scale-x-0 group-hover:scale-x-100"
-              }`}
-            />
           </Link>
           <Link
             href="/about"
-            className={`relative group py-1 whitespace-nowrap transition-colors ${
+            className={`whitespace-nowrap pb-1 transition-colors ${
               pathname === "/about"
-                ? "text-[#FACC15]"
-                : "text-white hover:text-[#FACC15]"
+                ? "text-[#E9D28A] border-b border-[#E9D28A]"
+                : "text-white/95 hover:text-white"
             }`}
           >
             About Us
-            <span
-              className={`absolute left-0 bottom-0 w-full h-0.5 bg-[#FACC15] transition-transform duration-300 origin-left ${
-                pathname === "/about"
-                  ? "scale-x-100"
-                  : "scale-x-0 group-hover:scale-x-100"
-              }`}
-            />
           </Link>
           <Link
             href="/services"
-            className={`relative group py-1 whitespace-nowrap transition-colors ${
+            className={`whitespace-nowrap pb-1 transition-colors ${
               pathname === "/services"
-                ? "text-[#FACC15]"
-                : "text-white hover:text-[#FACC15]"
+                ? "text-[#E9D28A] border-b border-[#E9D28A]"
+                : "text-white/95 hover:text-white"
             }`}
           >
             Services
-            <span
-              className={`absolute left-0 bottom-0 w-full h-0.5 bg-[#FACC15] transition-transform duration-300 origin-left ${
-                pathname === "/services"
-                  ? "scale-x-100"
-                  : "scale-x-0 group-hover:scale-x-100"
-              }`}
-            />
           </Link>
           <Link
             href="/blog"
-            className={`relative group py-1 whitespace-nowrap transition-colors ${
+            className={`whitespace-nowrap pb-1 transition-colors ${
               pathname === "/blog"
-                ? "text-[#FACC15]"
-                : "text-white hover:text-[#FACC15]"
+                ? "text-[#E9D28A] border-b border-[#E9D28A]"
+                : "text-white/95 hover:text-white"
             }`}
           >
             Blog
-            <span
-              className={`absolute left-0 bottom-0 w-full h-0.5 bg-[#FACC15] transition-transform duration-300 origin-left ${
-                pathname === "/blog"
-                  ? "scale-x-100"
-                  : "scale-x-0 group-hover:scale-x-100"
-              }`}
-            />
           </Link>
         </div>
 
         {/* Mobile Menu Button */}
         <button
-          className="md:hidden text-white p-2 rounded-md hover:bg-white/10 focus:outline-none"
+          className="md:hidden text-white p-2 rounded-md hover:bg-white/10 focus:outline-none ml-auto"
           onClick={toggleMenu}
           aria-label="Toggle menu"
         >
@@ -124,11 +96,11 @@ export default function SiteHeader() {
 
       {/* Mobile Navigation */}
       {isMenuOpen && (
-        <div className="md:hidden flex flex-col items-center py-4 bg-[#3B6296] border-t border-white/15 rounded-b-[24px] shadow-lg">
+        <div className="md:hidden flex flex-col items-center py-4 bg-[#3E6291] border-t border-white/15 rounded-b-[30px] shadow-lg">
           <Link
             href="/"
             className={`py-3 text-base w-full text-center ${
-              pathname === "/" ? "text-[#FACC15] font-semibold" : "text-white"
+              pathname === "/" ? "text-[#E9D28A] font-semibold" : "text-white/95"
             }`}
             onClick={() => setIsMenuOpen(false)}
           >
@@ -138,8 +110,8 @@ export default function SiteHeader() {
             href="/about"
             className={`py-3 text-base w-full text-center ${
               pathname === "/about"
-                ? "text-[#FACC15] font-semibold"
-                : "text-white"
+                ? "text-[#E9D28A] font-semibold"
+                : "text-white/95"
             }`}
             onClick={() => setIsMenuOpen(false)}
           >
@@ -149,8 +121,8 @@ export default function SiteHeader() {
             href="/services"
             className={`py-3 text-base w-full text-center ${
               pathname === "/services"
-                ? "text-[#FACC15] font-semibold"
-                : "text-white"
+                ? "text-[#E9D28A] font-semibold"
+                : "text-white/95"
             }`}
             onClick={() => setIsMenuOpen(false)}
           >
@@ -160,8 +132,8 @@ export default function SiteHeader() {
             href="/blog"
             className={`py-3 text-base w-full text-center ${
               pathname === "/blog"
-                ? "text-[#FACC15] font-semibold"
-                : "text-white"
+                ? "text-[#E9D28A] font-semibold"
+                : "text-white/95"
             }`}
             onClick={() => setIsMenuOpen(false)}
           >
