@@ -198,7 +198,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-6">
           <AboutVideoPlayer
             src="/images/aboutpage/about_video.mp4"
-            poster="/images/aboutpage/about_video.png"
+            poster="/images/aboutpage/about_video_thumbnail.jpg"
           />
         </div>
       </section>
