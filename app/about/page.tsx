@@ -5,7 +5,7 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative w-full bg-[#00418d] text-white relative overflow-hidden pt-24">
+      <section className="relative w-full bg-[#00418d] text-white overflow-hidden py-12">
         <video
           className="absolute top-0 left-0 w-full h-full object-cover z-0"
           autoPlay
@@ -48,65 +48,54 @@ export default function AboutPage() {
 
       {/* Features Section */}
       <section className="w-full bg-white py-8">
-        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-6 auto-rows-min">
-          <div className="group bg-white overflow-hidden hover:bg-[#00418d] transition-all duration-500 p-6 rounded-lg shadow-lg flex flex-col items-center text-center h-[250px] hover:h-[350px]">
+        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-6">
+          <div className="group bg-white overflow-hidden hover:bg-[#00418d] transition-all duration-300 p-6 rounded-lg shadow-lg flex flex-col items-center text-center">
             <Image
               src="/images/aboutpage/eye.gif"
-              alt="Eye-if"
+              alt="Our Vision"
               width={200}
               height={200}
-              className="w-auto h-auto max-h-32 object-contain mb-4"
+              className="w-auto h-24 object-contain mb-3"
             />
-            <h3 className="text-[#272727] font-bold group-hover:text-white transition-colors duration-300">
+            <h3 className="text-[#272727] font-bold group-hover:text-white transition-colors duration-300 mb-2">
               OUR VISION
             </h3>
-            <p className="opacity-0 group-hover:opacity-100 group-hover:mt-4 transition-opacity duration-500 text-sm text-[#272727] group-hover:text-white text-center">
+            <p className="text-sm text-gray-600 group-hover:text-white/95 transition-colors duration-300 text-center">
               We envision a future where skill assessments empower companies to
               grow confidently by hiring and developing talent based on data,
               not guesswork.
             </p>
           </div>
-          <div className="group bg-white overflow-hidden hover:bg-[#00418d] transition-all duration-500 p-6 rounded-lg shadow-lg flex flex-col items-center text-center h-[250px] hover:h-[350px]">
-            {/* <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center mb-4 border-2 border-[#00418d]">
-              <div className="w-12 h-12 border-4 border-[#00418d] rounded-full relative">
-                <div className="absolute w-6 h-6 bg-[#c3dfff] rounded-full left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"></div>
-              </div>
-            </div> */}
+          <div className="group bg-white overflow-hidden hover:bg-[#00418d] transition-all duration-300 p-6 rounded-lg shadow-lg flex flex-col items-center text-center">
             <Image
               src="/images/aboutpage/mission.gif"
-              alt="Eye-if"
+              alt="Our Mission"
               width={200}
               height={200}
-              className="w-auto h-auto max-h-32 object-contain mb-4"
+              className="w-auto h-24 object-contain mb-3"
             />
-            <h3 className="text-[#272727] font-bold group-hover:text-white transition-colors duration-300">
+            <h3 className="text-[#272727] font-bold group-hover:text-white transition-colors duration-300 mb-2">
               OUR MISSION
             </h3>
-            <p className="opacity-0 group-hover:opacity-100 group-hover:mt-4 transition-opacity duration-500 text-sm text-[#272727] group-hover:text-white text-center">
+            <p className="text-sm text-gray-600 group-hover:text-white/95 transition-colors duration-300 text-center">
               We envision a future where skill assessments empower companies to
               grow confidently by hiring and developing talent based on data,
               not guesswork.
             </p>
           </div>
 
-          <div className="group bg-white overflow-hidden hover:bg-[#00418d] transition-all duration-500 p-6 rounded-lg shadow-lg flex flex-col items-center text-center h-[250px] hover:h-[350px]">
-            {/* <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center mb-4 border-2 border-[#00418d]">
-              <div className="w-12 h-12 relative">
-                <div className="absolute w-10 h-10 border-4 border-[#00418d] rounded-full left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"></div>
-                <div className="absolute w-4 h-4 bg-[#c3dfff] rounded-full left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"></div>
-              </div>
-            </div> */}
+          <div className="group bg-white overflow-hidden hover:bg-[#00418d] transition-all duration-300 p-6 rounded-lg shadow-lg flex flex-col items-center text-center">
             <Image
               src="/images/aboutpage/purpose.gif"
-              alt="Eye-if"
+              alt="Our Purpose"
               width={200}
               height={200}
-              className="w-auto h-auto max-h-32 object-contain"
+              className="w-auto h-24 object-contain mb-3"
             />
-            <h3 className="text-[#272727] font-bold group-hover:text-white transition-colors duration-300">
+            <h3 className="text-[#272727] font-bold group-hover:text-white transition-colors duration-300 mb-2">
               OUR PURPOSE
             </h3>
-            <p className="opacity-0 group-hover:opacity-100 group-hover:mt-4 transition-opacity duration-500 text-sm text-[#272727] group-hover:text-white text-center">
+            <p className="text-sm text-gray-600 group-hover:text-white/95 transition-colors duration-300 text-center">
               We envision a future where skill assessments empower companies to
               grow confidently by hiring and developing talent based on data,
               not guesswork.
@@ -116,48 +105,48 @@ export default function AboutPage() {
       </section>
 
       {/* About Section */}
-      <section className="w-full bg-white py-12">
+      <section className="w-full bg-white py-6 md:py-8">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col md:flex-row gap-8 items-center">
             <div className="w-full md:w-1/2">
-              <h2 className="text-3xl md:text-4xl font-bold text-[#00418d] mb-6">
+              <h2 className="text-3xl md:text-4xl font-bold text-[#00418d] mb-4">
                 Who We Are ?
               </h2>
-              <p className="text-[#272727] mb-6">
+              <p className="text-[#272727] mb-4 leading-relaxed">
                 We are your partner in skill assessment. Our expertise lies in
                 assessing skill levels in people and quantifying them...
               </p>
-              <p className="text-sm text-[#272727] mb-4">
+              <p className="text-sm text-[#272727] mb-3 italic">
                 "SkillKwiz has a single purpose and that is to create
                 stakeholder value..."
               </p>
-              <p className="text-sm text-[#272727]">
+              <p className="text-sm text-[#272727] font-medium">
                 -Venugopal B A<br />
                 CEO, SkillKwiz
               </p>
             </div>
 
-            <div className="w-full md:w-1/2 flex justify-center gap-4">
+            <div className="w-full md:w-1/2 grid grid-cols-3 gap-4 items-center">
               <Image
                 src="/images/aboutpage/about_who_we_are-0.png"
                 alt="Team collaboration"
-                height={200}
-                width={100}
-                className="rounded-lg w-auto h-auto animate-float-delay-2"
+                height={240}
+                width={180}
+                className="rounded-lg w-full h-auto object-cover transition-transform duration-300 hover:-translate-y-1"
               />
               <Image
                 src="/images/aboutpage/about_who_we_are-1.png"
                 alt="Team collaboration"
-                height={200}
-                width={100}
-                className="rounded-lg w-auto h-auto animate-float-delay-1"
+                height={240}
+                width={180}
+                className="rounded-lg w-full h-auto object-cover transition-transform duration-300 hover:-translate-y-1"
               />
               <Image
                 src="/images/aboutpage/about_who_we_are-2.png"
                 alt="Team collaboration"
-                height={200}
-                width={100}
-                className="rounded-lg w-auto h-auto animate-float-delay-2"
+                height={240}
+                width={180}
+                className="rounded-lg w-full h-auto object-cover transition-transform duration-300 hover:-translate-y-1"
               />
             </div>
           </div>
@@ -165,7 +154,7 @@ export default function AboutPage() {
       </section>
 
       {/* CEO Section */}
-      <section className="w-full bg-white py-12">
+      <section className="w-full bg-white py-6 md:py-8">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col md:flex-row gap-8 items-start">
             <div className="w-full md:w-1/3">
