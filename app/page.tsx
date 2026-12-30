@@ -60,7 +60,7 @@ export default function HomePage() {
     <div className="min-h-screen bg-white">
       <section className="relative w-full -mt-16 min-h-[600px] lg:h-[calc(100vh-16px)] max-h-[780px] flex flex-col justify-between overflow-hidden bg-white">
         {/* Dark Blue Tech Background */}
-        <div className="relative w-full rounded-b-[32px] overflow-hidden pt-24 md:pt-28 pb-24 md:pb-28">
+        <div className="relative w-full rounded-b-[32px] overflow-hidden pt-24 md:pt-28 pb-36 md:pb-44">
           <img
             src="/images/homepage/why_choose_banner_2.png"
             alt="Tech network background"
@@ -98,7 +98,7 @@ export default function HomePage() {
         </div>
 
         {/* 3D Figures Overlapping Bottom Edge of Blue Section */}
-        <div className="relative z-30 w-full -mt-20 md:-mt-28 pointer-events-none">
+        <div className="relative z-30 w-full -mt-36 sm:-mt-44 md:-mt-52 pointer-events-none">
           <img
             src="/images/homepage/call-center.png"
             alt="Candidates taking skill assessments"
