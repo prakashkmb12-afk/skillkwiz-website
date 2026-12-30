@@ -23,26 +23,16 @@ const features = [
 
 export default function WhyChooseSection() {
   return (
-    <section className="py-16 bg-white text-white relative overflow-hidden">
-      {/* Top dark-blue tech banner */}
-      <div className="absolute top-0 left-0 right-0 h-[36%] bg-[#001a5c] z-0 overflow-hidden">
+    <section className="py-16 bg-[#001a5c] text-white relative overflow-hidden">
+      {/* Continuous full-bleed dark-blue tech background */}
+      <div className="absolute inset-0 z-0 overflow-hidden">
         <img
           src="/images/homepage/why_choose_banner_2.png"
           alt=""
-          className="w-full h-full object-cover opacity-85"
+          className="w-full h-full object-cover opacity-90"
           aria-hidden="true"
         />
-      </div>
-
-      {/* Bottom dark-blue tech banner with globe */}
-      <div className="absolute bottom-0 left-0 right-0 h-[36%] bg-[#001a5c] z-0 overflow-hidden">
-        <img
-          src="/images/homepage/why_choose_banner_2.png"
-          alt=""
-          className="w-full h-full object-cover opacity-85"
-          aria-hidden="true"
-        />
-        <div className="absolute inset-x-0 top-0 flex justify-center opacity-45 pointer-events-none">
+        <div className="absolute inset-x-0 bottom-0 flex justify-center opacity-35 pointer-events-none">
           <img
             src="/images/homepage/home_globe.gif"
             alt=""
@@ -52,7 +42,7 @@ export default function WhyChooseSection() {
         </div>
       </div>
 
-      <div className="max-w-6xl mx-auto px-6 relative z-10">
+      <div className="max-w-6xl mx-auto px-6 relative z-10 bg-transparent">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-3 drop-shadow">
           Why Choose <span className="text-[#f6c648]">SkillKwiz</span> ?
         </h2>
@@ -62,8 +52,8 @@ export default function WhyChooseSection() {
           in your organization.
         </p>
 
-        {/* Responsive 3-card row spanning the white middle band */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mb-16 items-stretch">
+        {/* Transparent card row wrapper — only individual cards have bg-white */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 mb-16 items-stretch bg-transparent">
           {features.map((feature, index) => (
             <div
               key={feature.title}
