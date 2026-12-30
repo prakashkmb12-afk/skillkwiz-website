@@ -58,71 +58,64 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Outer Hero Wrapper */}
-      <div className="relative w-full overflow-hidden bg-white">
-        {/* Dark Blue Tech Background */}
-        <section
-          ref={heroRef}
-          className="relative w-full -mt-16 rounded-b-[30px] overflow-hidden pt-28 md:pt-32 pb-44 md:pb-56 bg-[#001a5c]"
-        >
+      <section className="relative w-full bg-white overflow-x-clip">
+        {/* Dark Blue Tech Background (Top ~60%) */}
+        <div className="relative w-full rounded-b-[32px] overflow-hidden pt-28 md:pt-32 pb-36 sm:pb-48 md:pb-56">
           <img
             src="/images/homepage/why_choose_banner_2.png"
-            alt=""
+            alt="Tech network background"
             className="absolute inset-0 w-full h-full object-cover object-center"
-            aria-hidden="true"
           />
+          <div className="absolute inset-0 bg-[#071B44]/55" />
 
-          <div className="relative z-20 max-w-[1280px] mx-auto px-8 md:px-14 flex flex-col md:flex-row items-center justify-between gap-8">
-            {/* Left Text Block */}
+          <div className="relative z-20 max-w-[1280px] mx-auto px-6 md:px-14 flex flex-col md:flex-row items-center justify-between gap-8">
+            {/* Left Text Column */}
             <div className="max-w-[600px] text-left">
-              <h1 className="text-4xl sm:text-5xl md:text-[54px] font-bold text-white leading-[1.15] tracking-tight">
+              <h1 className="text-4xl sm:text-5xl md:text-[56px] font-bold text-white leading-[1.15] tracking-tight">
                 Master Your Skills with
                 <br />
                 Engaging Quizzes!
               </h1>
-              <p className="mt-5 text-lg md:text-[21px] text-white/90 font-normal leading-[1.45] max-w-[500px]">
-                Interactive, fun, and personalized learning designed to boost
-                your knowledge effortlessly.
+              <p className="mt-5 text-lg md:text-[21px] text-white/90 leading-[1.45] max-w-[500px]">
+                Interactive, fun, and personalized learning designed to boost your
+                knowledge effortlessly.
               </p>
-              <Link
-                href="/services"
+              <a
+                href="#login"
                 className="mt-7 inline-flex items-center justify-center rounded-full bg-[#F44B68] hover:bg-[#e13b58] text-white font-semibold text-base md:text-lg px-9 py-3 shadow-md transition"
               >
                 Get Started
-              </Link>
+              </a>
             </div>
 
-            {/* Right Globe */}
+            {/* Right Rotating Globe */}
             <img
               src="/images/homepage/home_globe.gif"
-              alt="SkillKwiz globe"
-              className="w-56 h-56 sm:w-64 sm:h-64 md:w-[320px] md:h-[320px] object-contain shrink-0 md:mr-4"
+              alt="Global skill assessment"
+              className="w-56 h-56 sm:w-64 sm:h-64 md:w-[320px] md:h-[320px] object-contain shrink-0"
             />
           </div>
-        </section>
+        </div>
 
-        {/* Full-Width 3D Figures Row (Overlapping Bottom of Blue Section) */}
-        <div
-          ref={callCenterRef}
-          className="relative z-30 w-full -mt-32 sm:-mt-44 md:-mt-56 pointer-events-none"
-        >
+        {/* Full-Width 3D Figures Overlapping Bottom Edge of Blue Section */}
+        <div className="relative z-30 w-full -mt-28 sm:-mt-40 md:-mt-52 pointer-events-none">
           <img
-            src="/images/homepage/call-center.png"
-            alt="3D figures wearing orange headsets and typing on orange laptops"
+            src="/images/hero-figures.png"
+            alt="Candidates taking skill assessments"
             className="w-full h-auto block object-cover object-bottom"
           />
         </div>
 
         {/* Bottom-Left Orange Ribbon Banner */}
         <div
-          className="absolute bottom-0 left-0 z-40 bg-[#EC8F1A] text-white font-semibold text-lg sm:text-xl md:text-[22px] leading-[1.3] text-center px-10 md:px-14 py-5 md:py-6 pr-16 md:pr-20"
+          className="absolute bottom-0 left-0 z-40 bg-[#EC8F1A] text-white font-semibold text-base sm:text-lg md:text-[22px] leading-[1.3] text-center px-8 sm:px-12 md:px-16 py-4 sm:py-5 md:py-6 pr-14 sm:pr-20"
           style={{ clipPath: "polygon(0 0, 100% 0, 88% 100%, 0 100%)" }}
         >
           SkillKwiz – Verified Skills,
           <br />
           Simplified Hiring
         </div>
-      </div>
+      </section>
 
       {/* 4-Slide Banner Carousel */}
       <div className="relative z-20 bg-white pt-10 pb-12">
