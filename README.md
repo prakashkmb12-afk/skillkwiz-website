@@ -42,3 +42,5 @@ npm start
 
 - Sample reports (`View Report` and blog links) download `public/dummy-report.pdf`.
 - For Vercel deployment, set the Install Command to `npm install --legacy-peer-deps`.
+
+Live Link : https://skillkwiz-website-navy.vercel.app/
