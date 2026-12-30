@@ -105,7 +105,7 @@ export default function AboutPage() {
       </section>
 
       {/* About Section */}
-      <section className="w-full bg-white py-6 md:py-8">
+      <section className="w-full bg-white py-12 md:py-16">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col md:flex-row gap-8 items-center">
             <div className="w-full md:w-1/2">
@@ -130,23 +130,23 @@ export default function AboutPage() {
               <Image
                 src="/images/aboutpage/about_who_we_are-0.png"
                 alt="Team collaboration"
-                height={260}
+                height={280}
                 width={180}
-                className="rounded-2xl w-full h-auto object-cover shadow-md transition-transform duration-300 hover:-translate-y-1"
+                className="rounded-2xl w-full h-[240px] sm:h-[260px] md:h-[280px] object-cover shadow-md transition-transform duration-300 hover:-translate-y-1"
               />
               <Image
                 src="/images/aboutpage/about_who_we_are-1.png"
                 alt="Team collaboration"
-                height={260}
+                height={280}
                 width={180}
-                className="rounded-2xl w-full h-auto object-cover shadow-md mt-8 md:mt-10 transition-transform duration-300 hover:-translate-y-1"
+                className="rounded-2xl w-full h-[240px] sm:h-[260px] md:h-[280px] object-cover shadow-md mt-6 md:mt-8 transition-transform duration-300 hover:-translate-y-1"
               />
               <Image
                 src="/images/aboutpage/about_who_we_are-2.png"
                 alt="Team collaboration"
-                height={260}
+                height={280}
                 width={180}
-                className="rounded-2xl w-full h-auto object-cover shadow-md transition-transform duration-300 hover:-translate-y-1"
+                className="rounded-2xl w-full h-[240px] sm:h-[260px] md:h-[280px] object-cover shadow-md transition-transform duration-300 hover:-translate-y-1"
               />
             </div>
           </div>
