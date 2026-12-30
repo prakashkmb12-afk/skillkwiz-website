@@ -238,9 +238,13 @@ export default function EmployerCandidateList() {
                     </div>
                   </div>
                 </div>
-                <button className="bg-[#00bcd4] text-white px-4 py-2 rounded-lg hover:bg-[#00a5bb]">
+                <a
+                  href="/dummy-report.pdf"
+                  download="dummy-report.pdf"
+                  className="bg-[#00bcd4] text-white px-4 py-2 rounded-lg hover:bg-[#00a5bb] transition-colors inline-block text-center whitespace-nowrap"
+                >
                   View Report
-                </button>
+                </a>
               </div>
             </div>
           ))}

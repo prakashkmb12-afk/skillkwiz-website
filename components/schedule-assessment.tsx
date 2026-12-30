@@ -2,9 +2,11 @@
 
 import { useState } from "react";
 import { Info, Calendar, Clock } from "lucide-react";
+import SuccessMessage from "@/components/success-message";
 
 export default function ScheduleAssessment() {
   const [selectedCompany, setSelectedCompany] = useState<string>("microsoft");
+  const [showSuccess, setShowSuccess] = useState(false);
 
   return (
     <div className="text-white">
@@ -267,11 +269,25 @@ export default function ScheduleAssessment() {
 
         {/* Submit Button */}
         <div className="flex justify-center mt-8">
-          <button className="px-20 py-2 rounded bg-gradient-to-r from-[#4ECDC4] to-[#2d8a84] text-white hover:opacity-90">
+          <button
+            type="button"
+            onClick={() => setShowSuccess(true)}
+            className="px-20 py-2 rounded bg-gradient-to-r from-[#4ECDC4] to-[#2d8a84] text-white hover:opacity-90 font-medium"
+          >
             Submit
           </button>
         </div>
       </div>
+
+      {showSuccess && (
+        <SuccessMessage
+          asModal
+          title="Thank You!"
+          message="Your skill assessment slot has been scheduled successfully. We have sent the confirmation details to your email."
+          buttonText="Close"
+          onContinue={() => setShowSuccess(false)}
+        />
+      )}
     </div>
   );
 }

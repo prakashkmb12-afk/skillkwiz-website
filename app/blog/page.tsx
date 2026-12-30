@@ -67,9 +67,13 @@ export default function BlogPage() {
                     />
                   </div>
                   <h3 className="text-lg font-bold mb-1">{post.title}</h3>
-                  <p className="text-sm text-[#00418d] font-medium">
+                  <a
+                    href="/dummy-report.pdf"
+                    download="dummy-report.pdf"
+                    className="text-sm text-[#00418d] font-medium hover:underline w-fit"
+                  >
                     {post.subtitle}
-                  </p>
+                  </a>
                 </div>
               ))}
             </div>

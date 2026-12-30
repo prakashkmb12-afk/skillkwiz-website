@@ -2,12 +2,14 @@
 
 import { useState } from "react";
 import { Upload } from "lucide-react";
+import SuccessMessage from "@/components/success-message";
 
 export default function EmployerAssessmentRequest() {
   const [selectedSkills, setSelectedSkills] = useState<string[]>([
     "C++",
     "Python",
   ]);
+  const [showSuccess, setShowSuccess] = useState(false);
 
   const toggleSkill = (skill: string) => {
     if (selectedSkills.includes(skill)) {
@@ -290,7 +292,28 @@ export default function EmployerAssessmentRequest() {
             skill assessment of specified job candidate.
           </p>
         </div>
+
+        {/* Submit Button */}
+        <div className="flex justify-center pt-2">
+          <button
+            type="button"
+            onClick={() => setShowSuccess(true)}
+            className="px-16 py-2.5 rounded bg-gradient-to-r from-[#4ECDC4] to-[#2d8a84] text-white hover:opacity-90 font-medium"
+          >
+            Submit Request
+          </button>
+        </div>
       </div>
+
+      {showSuccess && (
+        <SuccessMessage
+          asModal
+          title="Thank You!"
+          message="Your assessment request has been submitted successfully. The candidate will receive an invitation shortly."
+          buttonText="Close"
+          onContinue={() => setShowSuccess(false)}
+        />
+      )}
     </div>
   );
 }
