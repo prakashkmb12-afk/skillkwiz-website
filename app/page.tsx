@@ -58,92 +58,100 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Main container with relative positioning */}
-      <div className="relative">
-        {/* Video Section at the top */}
+      {/* Main Hero Container */}
+      <div className="relative bg-white">
+        {/* Dark Blue Tech Hero Section */}
         <section
           ref={heroRef}
-          className="relative w-full min-h-[520px] md:min-h-[600px] bg-[#00418d] text-white overflow-hidden"
+          className="relative w-full -mt-16 pt-24 md:pt-28 pb-24 sm:pb-36 md:pb-48 bg-[#001a5c] text-white overflow-hidden rounded-b-3xl"
           style={{ zIndex: 1 }}
         >
-          {/* Background Video */}
-          <video
-            className="absolute top-0 left-0 w-full h-full object-cover"
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            poster="/images/aboutpage/about_video.png"
-          >
-            <source src="/images/homepage/banner_video.mp4" type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
-          <div className="absolute inset-0 bg-[#051b3d]/45 z-0" />
+          {/* Dark Blue Plexus/Network Background */}
+          <Image
+            src="/images/homepage/why_choose_banner_2.png"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-center opacity-95"
+            aria-hidden="true"
+          />
+          <div
+            className="absolute inset-0 bg-gradient-to-r from-[#001a5c]/70 via-[#00246b]/45 to-[#001a5c]/60 z-0"
+            aria-hidden="true"
+          />
 
-          <div className="max-w-7xl mx-auto px-6 py-16 md:py-24 relative z-10 h-full">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-              <div>
-                <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-                  Assessments in Secure Centers
+          <div className="max-w-7xl mx-auto px-6 relative z-10">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+              {/* Left Side Hero Content */}
+              <div className="text-center lg:text-left">
+                <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight">
+                  Master Your Skills with
+                  <br />
+                  Engaging Quizzes!
                 </h1>
-                <p className="text-base md:text-lg text-white/90 mb-8 max-w-xl">
-                  Verified skill assessments designed to help employers hire
-                  with confidence and candidates showcase real talent.
+                <p className="text-base sm:text-lg text-white/90 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                  Interactive, fun, and personalized learning designed to boost
+                  your knowledge effortlessly.
                 </p>
                 <Link
                   href="/services"
-                  className="inline-flex items-center justify-center bg-[#f73e5d] text-white px-8 py-3 rounded-full font-medium hover:bg-[#e13250] transition-colors shadow-md"
+                  className="inline-flex items-center justify-center bg-[#ff4d6d] hover:bg-[#e63e5d] text-white px-9 py-3 rounded-full font-semibold transition-colors shadow-lg"
                 >
                   Get Started
                 </Link>
               </div>
 
-              {/* Globe Image positioned to the right of the text */}
-              <div ref={globeRef} className="flex justify-center items-center">
+              {/* Right Side Rotating Globe */}
+              <div ref={globeRef} className="flex justify-center lg:justify-end items-center">
                 <Image
                   src="/images/homepage/home_globe.gif"
-                  alt="SkillKwiz assessment platform"
-                  width={600}
-                  height={400}
-                  className="w-full max-w-md h-auto"
+                  alt="SkillKwiz assessment platform globe"
+                  width={460}
+                  height={460}
+                  className="w-64 sm:w-80 md:w-96 h-auto"
+                  priority
                 />
               </div>
             </div>
           </div>
         </section>
 
-        {/* Call Center Banner Image */}
-        <div
-          ref={callCenterRef}
-          className="relative w-full -mt-12 md:-mt-20"
-          style={{ zIndex: 2 }}
-        >
-          <Image
-            src="/images/homepage/call-center.png"
-            alt="Call center agents with headsets"
-            width={1920}
-            height={980}
-            className="w-full h-auto object-cover"
-          />
-        </div>
-
-        {/* SkillKwiz Ribbon Tag - Positioned cleanly below the call center image */}
-        <div className="relative -mt-6 md:-mt-10 overflow-hidden" style={{ zIndex: 3 }}>
+        {/* Foreground 3D Figures Overlapping Bottom Edge + Bottom-Left Orange Ribbon */}
+        <div className="relative bg-white" style={{ zIndex: 2 }}>
           <div
-            className="bg-[#e68a00] text-white py-3.5 pl-6 pr-12 sm:pl-8 sm:pr-14 inline-block shadow-md"
-            style={{
-              clipPath:
-                "polygon(0 0, calc(100% - 20px) 0, 100% 50%, calc(100% - 20px) 100%, 0 100%)",
-            }}
+            ref={callCenterRef}
+            className="max-w-7xl mx-auto px-4 sm:px-6 -mt-20 sm:-mt-32 md:-mt-44"
           >
-            <h2 className="text-base sm:text-xl font-bold">
-              SkillKwiz – Verified Skills, Simplified Hiring
-            </h2>
+            <Image
+              src="/images/homepage/call-center.png"
+              alt="3D figures wearing orange headphones with orange laptops"
+              width={1920}
+              height={980}
+              className="w-full h-auto object-contain mx-auto"
+              priority
+            />
+          </div>
+
+          {/* Bottom-Left Orange Ribbon Banner */}
+          <div className="relative -mt-4 sm:-mt-8 md:-mt-12 z-30">
+            <div
+              className="bg-[#e68a00] text-white py-3.5 pl-6 pr-12 sm:pl-10 sm:pr-16 inline-block shadow-md text-center"
+              style={{
+                clipPath:
+                  "polygon(0 0, 92% 0, 100% 50%, 92% 100%, 0 100%)",
+              }}
+            >
+              <h2 className="text-sm sm:text-lg md:text-xl font-bold leading-snug">
+                SkillKwiz – Verified Skills,
+                <br />
+                Simplified Hiring
+              </h2>
+            </div>
           </div>
 
           {/* 4-Slide Banner Carousel */}
-          <div className="mt-8 mb-12">
+          <div className="mt-10 mb-12">
             <LetterCarousel />
           </div>
         </div>

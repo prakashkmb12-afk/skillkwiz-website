@@ -16,8 +16,8 @@ export default function SiteHeader() {
 
   return (
     <header className="w-full fixed top-0 left-0 z-50 bg-transparent pointer-events-none">
-      <nav className="pointer-events-auto flex flex-col w-full md:w-11/12 lg:w-4/5 max-w-5xl mx-auto bg-[#335f92] text-white md:rounded-b-3xl shadow-md">
-        <div className="flex items-center justify-between h-16 px-4 sm:px-6">
+      <nav className="pointer-events-auto flex flex-col w-full md:w-11/12 lg:w-4/5 max-w-5xl mx-auto bg-[#335f92]/95 backdrop-blur-sm text-white md:rounded-b-3xl shadow-md">
+        <div className="flex items-center justify-between h-16 px-4 sm:px-8">
           {/* Brand Logo + Text */}
           <Link
             href="/"
@@ -43,12 +43,18 @@ export default function SiteHeader() {
               href="/"
               className={`relative group py-2 text-sm lg:text-base transition-all whitespace-nowrap ${
                 pathname === "/"
-                  ? "text-yellow-400 font-semibold"
+                  ? "text-[#f6c648] font-semibold"
                   : "text-white hover:text-yellow-200"
               }`}
             >
               <span>Home</span>
-              <span className="absolute left-0 bottom-0 w-full h-0.5 bg-gradient-to-r from-blue-400 to-yellow-400 transform scale-x-0 origin-left transition-transform duration-300 group-hover:scale-x-100"></span>
+              <span
+                className={`absolute left-0 bottom-0 w-full h-0.5 bg-[#f6c648] transform origin-left transition-transform duration-300 ${
+                  pathname === "/"
+                    ? "scale-x-100"
+                    : "scale-x-0 group-hover:scale-x-100"
+                }`}
+              ></span>
             </Link>
             <Link
               href="/about"
