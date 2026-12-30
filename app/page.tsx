@@ -73,6 +73,8 @@ export default function HomePage() {
             muted
             loop
             playsInline
+            preload="metadata"
+            poster="/images/aboutpage/about_video.png"
           >
             <source src="/images/homepage/banner_video.mp4" type="video/mp4" />
             Your browser does not support the video tag.
