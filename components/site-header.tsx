@@ -16,8 +16,8 @@ export default function SiteHeader() {
 
   return (
     <header className="w-full fixed top-0 left-0 z-50 bg-transparent pointer-events-none">
-      <nav className="pointer-events-auto flex flex-col w-full md:w-11/12 lg:w-4/5 max-w-5xl mx-auto bg-[#335f92]/95 backdrop-blur-sm text-white md:rounded-b-3xl shadow-md">
-        <div className="flex items-center justify-between h-16 px-4 sm:px-8">
+      <nav className="pointer-events-auto flex flex-col w-full md:w-11/12 max-w-4xl mx-auto bg-[#335f92]/95 backdrop-blur-sm text-white md:rounded-b-2xl shadow-md">
+        <div className="flex items-center justify-between h-16 md:h-20 px-6 md:px-8">
           {/* Brand Logo + Text */}
           <Link
             href="/"

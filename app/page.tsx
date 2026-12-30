@@ -58,13 +58,12 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Main Hero Container */}
-      <div className="relative bg-white">
-        {/* Dark Blue Tech Hero Section */}
+      {/* Hero Wrapper */}
+      <div className="relative w-full overflow-hidden bg-white">
+        {/* Dark Blue Tech Background Section */}
         <section
           ref={heroRef}
-          className="relative w-full -mt-16 pt-24 md:pt-28 pb-24 sm:pb-36 md:pb-48 bg-[#001a5c] text-white overflow-hidden rounded-b-3xl"
-          style={{ zIndex: 1 }}
+          className="relative w-full -mt-16 pt-24 md:pt-32 pb-28 sm:pb-36 md:pb-48 bg-[#001a5c] text-white overflow-hidden rounded-b-[2rem] z-10"
         >
           {/* Dark Blue Plexus/Network Background */}
           <Image
@@ -77,20 +76,20 @@ export default function HomePage() {
             aria-hidden="true"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-r from-[#001a5c]/70 via-[#00246b]/45 to-[#001a5c]/60 z-0"
+            className="absolute inset-0 bg-gradient-to-r from-[#001a5c]/70 via-[#00246b]/40 to-[#001a5c]/60 z-0"
             aria-hidden="true"
           />
 
-          <div className="max-w-7xl mx-auto px-6 relative z-10">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div className="max-w-7xl mx-auto px-6 md:px-10 relative z-30">
+            <div className="flex flex-col lg:flex-row items-center justify-between gap-8">
               {/* Left Side Hero Content */}
-              <div className="text-center lg:text-left">
+              <div className="max-w-xl text-center lg:text-left relative z-30">
                 <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight">
                   Master Your Skills with
                   <br />
                   Engaging Quizzes!
                 </h1>
-                <p className="text-base sm:text-lg text-white/90 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                <p className="text-base sm:text-lg text-white/90 mb-8 leading-relaxed">
                   Interactive, fun, and personalized learning designed to boost
                   your knowledge effortlessly.
                 </p>
@@ -103,13 +102,13 @@ export default function HomePage() {
               </div>
 
               {/* Right Side Rotating Globe */}
-              <div ref={globeRef} className="flex justify-center lg:justify-end items-center">
+              <div ref={globeRef} className="flex justify-center items-center shrink-0">
                 <Image
                   src="/images/homepage/home_globe.gif"
                   alt="SkillKwiz assessment platform globe"
-                  width={460}
-                  height={460}
-                  className="w-64 sm:w-80 md:w-96 h-auto"
+                  width={360}
+                  height={360}
+                  className="w-64 h-64 md:w-80 md:h-80 object-contain"
                   priority
                 />
               </div>
@@ -117,43 +116,36 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* Foreground 3D Figures Overlapping Bottom Edge + Bottom-Left Orange Ribbon */}
-        <div className="relative bg-white" style={{ zIndex: 2 }}>
-          <div
-            ref={callCenterRef}
-            className="max-w-7xl mx-auto px-4 sm:px-6 -mt-20 sm:-mt-32 md:-mt-44"
-          >
-            <Image
-              src="/images/homepage/call-center.png"
-              alt="3D figures wearing orange headphones with orange laptops"
-              width={1920}
-              height={980}
-              className="w-full h-auto object-contain mx-auto"
-              priority
-            />
-          </div>
+        {/* Foreground 3D Figures Overlapping Dark Blue Bottom Edge + Orange Ribbon */}
+        <div
+          ref={callCenterRef}
+          className="relative w-full -mt-24 md:-mt-36 lg:-mt-44 z-20 pointer-events-none"
+        >
+          <Image
+            src="/images/homepage/call-center.png"
+            alt="3D figures wearing orange headphones with orange laptops"
+            width={1400}
+            height={700}
+            className="w-full max-w-[1400px] mx-auto h-auto object-cover"
+            priority
+          />
 
           {/* Bottom-Left Orange Ribbon Banner */}
-          <div className="relative -mt-4 sm:-mt-8 md:-mt-12 z-30">
-            <div
-              className="bg-[#e68a00] text-white py-3.5 pl-6 pr-12 sm:pl-10 sm:pr-16 inline-block shadow-md text-center"
-              style={{
-                clipPath:
-                  "polygon(0 0, 92% 0, 100% 50%, 92% 100%, 0 100%)",
-              }}
-            >
-              <h2 className="text-sm sm:text-lg md:text-xl font-bold leading-snug">
-                SkillKwiz – Verified Skills,
-                <br />
-                Simplified Hiring
-              </h2>
-            </div>
+          <div
+            className="absolute bottom-4 sm:bottom-6 md:bottom-8 left-0 z-30 bg-[#F59E0B] text-white font-semibold text-sm sm:text-base md:text-xl px-6 sm:px-8 py-3 sm:py-4 pr-10 sm:pr-14 shadow-lg pointer-events-auto"
+            style={{
+              clipPath: "polygon(0 0, 90% 0, 100% 50%, 90% 100%, 0 100%)",
+            }}
+          >
+            SkillKwiz – Verified Skills,
+            <br />
+            Simplified Hiring
           </div>
+        </div>
 
-          {/* 4-Slide Banner Carousel */}
-          <div className="mt-10 mb-12">
-            <LetterCarousel />
-          </div>
+        {/* 4-Slide Banner Carousel */}
+        <div className="relative z-20 bg-white pt-8 pb-12">
+          <LetterCarousel />
         </div>
       </div>
 
